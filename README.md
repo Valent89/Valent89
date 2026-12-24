@@ -43,14 +43,16 @@ Como aficionado a la programación, desarrolla y comparte herramientas gratuitas
 
 </div>
 
-## 🚀 Proyectos destacados
+## 🚀 Empieza aquí
 
-| Proyecto | Descripción | Tecnologías |
+| Proyecto | Para qué sirve | Empieza |
 |---|---|---|
-| [Excel IA Pro](https://github.com/Valent89/Excel-IA-Pro) | Complemento de Excel con IA que convierte descripciones en español en fórmulas y código VBA; incluye Dashboard Builder, Power Query M y API propia (BYOK). | Excel · VBA · IA |
-| [Herramientas Estadísticas](https://github.com/Valent89/Herramientas-Estadisticas) | Herramientas web gratuitas para análisis estadístico: histogramas, probabilidad, regresión y diseño de experimentos, sin instalación. | Estadística · Web |
-| [valent89.github.io](https://github.com/Valent89/valent89.github.io) | Sitio personal y portafolio en GitHub Pages. | GitHub Pages |
-| [Caja-Registradora](https://github.com/Valent89/Caja-Registradora) | Aplicación web para registrar ventas, productos y cuentas por cobrar; funciona en el navegador y guarda los datos localmente. | JavaScript · Web |
+| [Herramientas gratis para datos e IA](https://valent89.github.io/) | Serie con enlaces verificados para limpiar datos, programar con IA gratis y entender GitHub sin instalar. | [Abrir sitio](https://valent89.github.io/) · [Repo](https://github.com/Valent89/Valent89.github.io) |
+| [Manual Buddy: chat gratis en Android](https://github.com/Valent89/manual-buddy-chat-gratis) | Instalación y chat gratis con modelos locales y en la nube, en español e inglés. | [Leer manual](https://github.com/Valent89/manual-buddy-chat-gratis) |
+| [OmniRoute + Open WebUI: modelos gratis](https://github.com/Valent89/omniroute-openwebui-modelos-gratis) | Una ventana local que conserva tu conversación y salta entre modelos gratuitos. | [Leer guía](https://github.com/Valent89/omniroute-openwebui-modelos-gratis) |
+| [Seguridad en servidores](https://github.com/Valent89/seguridad-servidores-recuperacion-hardening) | Recuperación legítima y hardening de Windows Server, con error de unidad Z explicado. | [Leer guía](https://github.com/Valent89/seguridad-servidores-recuperacion-hardening) |
+
+⭐ Si un proyecto te sirve, deja una estrella y compártelo: ayuda a que llegue a más personas.
 
 ## 📈 Estadísticas de GitHub
 
