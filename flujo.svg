@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-label="Valente Isidro. Flujo de trabajo: entender, conseguir, limpiar y construir con IA">
+<style>text{font-family:'Segoe UI',system-ui,sans-serif;text-anchor:middle;fill:#eef3fb}
+.p{animation:viaje 6s linear infinite}@keyframes viaje{to{transform:translateX(660px)}}
+.caja{animation:late 6s ease-in-out infinite}@keyframes late{8%{stroke-width:7}20%{stroke-width:3}}
+@media(prefers-reduced-motion:reduce){.p,.caja{animation:none}.p{display:none}}</style>
+<rect width="900" height="240" rx="18" fill="#10233f"/>
+<text x="450" y="46" font-size="32" font-weight="700">Valente Isidro</text>
+<text x="450" y="76" font-size="16" opacity=".8">Datos e inteligencia artificial desde Veracruz</text>
+<line x1="120" y1="142" x2="780" y2="142" stroke="#3d5a85" stroke-width="4"/>
+<circle class="p" style="animation-delay:-0.0s" cx="120" cy="142" r="6" fill="#5ec8e5"/><circle class="p" style="animation-delay:-1.5s" cx="120" cy="142" r="6" fill="#f2b441"/><circle class="p" style="animation-delay:-3.0s" cx="120" cy="142" r="6" fill="#8fd694"/><circle class="p" style="animation-delay:-4.5s" cx="120" cy="142" r="6" fill="#c8a6ff"/><g><rect class="caja" style="animation-delay:0.0s" x="90" y="112" width="60" height="60" rx="16" fill="#10233f" stroke="#5ec8e5" stroke-width="3"/>
+<text x="120" y="150" fill="#5ec8e5" font-size="22" font-weight="700">1</text><text x="120" y="196" font-size="17" font-weight="700">Entender</text><text x="120" y="216" font-size="14" opacity=".7">repositorios</text></g><g><rect class="caja" style="animation-delay:1.5s" x="310" y="112" width="60" height="60" rx="16" fill="#10233f" stroke="#f2b441" stroke-width="3"/>
+<text x="340" y="150" fill="#f2b441" font-size="22" font-weight="700">2</text><text x="340" y="196" font-size="17" font-weight="700">Conseguir</text><text x="340" y="216" font-size="14" opacity=".7">datos</text></g><g><rect class="caja" style="animation-delay:3.0s" x="530" y="112" width="60" height="60" rx="16" fill="#10233f" stroke="#8fd694" stroke-width="3"/>
+<text x="560" y="150" fill="#8fd694" font-size="22" font-weight="700">3</text><text x="560" y="196" font-size="17" font-weight="700">Limpiar</text><text x="560" y="216" font-size="14" opacity=".7">tablas y PDF</text></g><g><rect class="caja" style="animation-delay:4.5s" x="750" y="112" width="60" height="60" rx="16" fill="#10233f" stroke="#c8a6ff" stroke-width="3"/>
+<text x="780" y="150" fill="#c8a6ff" font-size="22" font-weight="700">4</text><text x="780" y="196" font-size="17" font-weight="700">Construir</text><text x="780" y="216" font-size="14" opacity=".7">con IA</text></g>
+</svg>
